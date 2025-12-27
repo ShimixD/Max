@@ -1,0 +1,16 @@
+{
+  "name": "max-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node deploy-commands.js && node index.js"
+  },
+  "keywords": [],
+  "author": "Shimi",
+  "license": "ISC",
+  "description": "Max es un bot de Discord creado especificamente para Dokiland.",
+  "dependencies": {
+    "discord.js": "^14.25.1"
+  }
+}
